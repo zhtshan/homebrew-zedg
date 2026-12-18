@@ -1,13 +1,13 @@
 cask "zedg-preview" do
-  version "1.34.0-pre.1"
+  version "1.34.0-pre.2"
 
   on_arm do
-    url "https://github.com/zhtshan/zed-globalization/releases/download/v1.34.0-pre.1/zedg-zh-cn-macos-aarch64-v1.34.0-pre.dmg"
-    sha256 "75e1d6df85fa28a877a1bcb4f2cc00bcc5b542d157aadfe9b0604966277ff8fb"
+    url "https://github.com/zhtshan/zed-globalization/releases/download/v1.34.0-pre.2/zedg-zh-cn-macos-aarch64-v1.34.0-pre.dmg"
+    sha256 "fd2a4453a3c81ca18dc18fa60f139c095f6d92e63d29ba5419a8b47b0a7d49bb"
   end
   on_intel do
-    url "https://github.com/zhtshan/zed-globalization/releases/download/v1.34.0-pre.1/zedg-zh-cn-macos-x86_64-v1.34.0-pre.dmg"
-    sha256 "dcd03c73be851a52f6c9e5a51611234c84b845bf32162f553b495fd9f239656c"
+    url "https://github.com/zhtshan/zed-globalization/releases/download/v1.34.0-pre.2/zedg-zh-cn-macos-x86_64-v1.34.0-pre.dmg"
+    sha256 "479f698d217b36c3b69071be387dbcfb1fdd386918e010f739b36b6870920257"
   end
 
   name "ZedG"
